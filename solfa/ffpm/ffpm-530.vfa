@@ -4,7 +4,7 @@
 [#] composer="H. S. Thompson (1840)"
 [#] description="FFPM 530"
 [#] verses={1}
-[#] meter={PM}
+[#] meter="P.M"
 
 [$] key={Bb} | time={4,4} | tempo={110} | voices={S,A,T,B}
 

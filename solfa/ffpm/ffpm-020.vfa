@@ -2,7 +2,7 @@
 [#] author="D.O. Jones (1880-1951)"
 [#] composer="R.H. Earnshaw"
 [#] description="FFPM 20"
-[#] meter={8,8,8,8}
+[#] meter="8.8.8.8"
 [#] tags={"evangelic","ffpm"}
 [#] language="mg"
 
@@ -17,14 +17,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |s        :-        :f        |m        :-        :-        ||
 [A] |r        :-        :t-1      |d        :-        :-        ||
 [T] |`r       :s`       :s        |s        :-        :-        ||
 [B] |t-1      :-        :s-1      |d        :-        :-        ||
 
 --
-
-[$] barline={double}
 
 [S] |d        :d        :t-1      |d        :-   .r   :m        ||
 [A] |d        :s-1      :s-1      |s-1      :-        :d        ||
@@ -47,14 +47,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |l        :-        :s        |f        :-        :-        ||
 [A] |d        :-        :di       |r        :-        :-        ||
 [T] |l        :-        :l        |l        :-        :-        ||
 [B] |f        :-        :m        |r        :-        :-        ||
 
 --
-
-[$] barline={double}
 
 [S] |r        :s        :f        |m        :-        :d        ||
 [A] |t-1      :d        :r        |d        :-        :l-1      ||

@@ -3,6 +3,7 @@
 [#] verses={1}
 [#] language="mg"
 [#] tags={"antema","evangelic"}
+[#] author="John Curwen"
 
 [$] key={Ab} | time={4,4} | tempo={80} | voices={S,A,T,B}
 
@@ -29,7 +30,7 @@
 --
 
 [S] |s            .,s   :s        .f        !m                  :-        .m        ||
-[A] |d            .,s-1 :s-1      .s-1      !s-1                :-        .s-1      ||
+[A] |d            .,s-1 :`s-1     .s-1`     !s-1                :-        .s-1      ||
 [T] |m            .,m   :m        .r        !d                  :-        .         ||
 [B] |d            .,d   :d        .d        !d                  :-        .         ||
 
@@ -183,7 +184,7 @@
 
 --
 
-[$] mark={F}
+[$] mark={F} | barline={double}
 
 [S] |d                  :-                  !-                  ||
 [A] |m-1                :-                  !-                  ||
@@ -194,7 +195,7 @@
 
 --
 
-[$] key={Db} | barline={double} | dynamics={p}
+[$] key={Db} | dynamics={p}
 
 [S] :s                  ||
 [A] :m                  ||
@@ -285,7 +286,7 @@
 
 --
 
-[$] mark={S:0.5} | barline={double:0.5} | dynamics={f:0.5}
+[$] mark={S:0.5} | barline={double:0} | dynamics={f:0.5}
 
 [S] :         .s        ||
 [A] :         .f        ||

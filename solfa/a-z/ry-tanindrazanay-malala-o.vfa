@@ -9,6 +9,7 @@
 [$] key={Bb} | time={4,4} | tempo={110} | voices={S,A,T,B}
 
 ;; @system layout="simplified"
+;; @verses include={1}
 
 ---
 

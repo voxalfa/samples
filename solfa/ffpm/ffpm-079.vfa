@@ -3,7 +3,7 @@
 [#] author="Manintimolalay"
 [#] description="FFPM 79"
 [#] verses={1}
-[#] meter={PM}
+[#] meter="P.M"
 
 [$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
 
@@ -18,7 +18,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2.5}
 
 [S] |`s                 :-        .f`       !m        .         :m            .,m   ||
 [A] |`m                 :-        .r`       !d        .         :d            .,d   ||
@@ -38,6 +38,8 @@
 
 --
 
+[$] barline={double}
+
 [S] |m                  :-                  !-                  :-                  ||
 [A] |d                  :-                  !-                  :-                  ||
 [T] |s                  :-                  !-                  :-                  ||
@@ -51,8 +53,6 @@
 [1] na@2_                         mpi_      di_       na_       nao@2\              @@
 
 --
-
-[$] barline={double:0}
 
 [S] |m                  :-                  !f        .m        :f        .l        ||
 [A] |d                  :-                  !r        .d        :r        .f        ||
@@ -68,7 +68,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2.5}
 
 [S] |s                  :-        .f        !m        .         :m        .m        ||
 [A] |m                  :-        .r        !d        .         :d        .d        ||
@@ -122,6 +122,8 @@
 
 --
 
+[$] barline={double}
+
 [S] |                   :                   !                   :                   ||
 [A] |                   :                   !                   :                   ||
 [T] |                   :                   !                   :                   ||
@@ -130,8 +132,6 @@
 [1] Ma_                 la@2_               la@2_               nao@2               @@
 
 --
-
-[$] barline={double:0}
 
 [S] |`l                 :-        .s`       !s        .f        :`l       .f`       ||
 [A] |`f                 :-        .m`       !m        .r        :`f       .r`       ||
